@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yashika Portfolio</title>
+<link rel="stylesheet" href="portfolio.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ✨ SPARKLES -->
+<div class="sparkles">
+  <span>✨</span>
+  <span>💖</span>
+  <span>🌸</span>
+  <span>💫</span>
+</div>
+
+<!-- 🌙 MODE -->
+<button id="modeToggle">🌙</button>
+
+<header>
+  <h1>Yashika Singh 💖</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#Connect with me ">Connect with me</a>
+    <a href="#Projects ">Projects</a>
+    <a href="#Achievements">Achievments</a>
+    <a href="#Contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h2 id="heroText">Hey, I’m Yashika Singh 🌸</h2>
+  <p> Computer Science ✨</p>
+
+  <img id="character" src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+   I am a Computer Science student with a strong interest in software Developement and problem-solving like DSA in java programming language . I have ean experience with working technologies like java, Node.js,  python, C++, C, react JS and various web development tools and I enjoy building practical projects that solve the real-world problems. I am currently more focused on improving my data structure and algorithm while I m having a good command on that but practice matters and I am seeking opprotunities to grow as a developer and contribute to meaningful projects.💻
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills 🌌</h2>
+
+  <div class="orbit-container">
+
+    <!-- INNER ORBIT -->
+    <div class="orbit orbit1">
+      <div class="planet">Java</div>
+      <div class="planet">Python</div>
+      <div class="planet">DSA</div>
+    </div>
+
+    <!-- MIDDLE ORBIT -->
+    <div class="orbit orbit2">
+      <div class="planet">HTML</div>
+      <div class="planet">CSS</div>
+      <div class="planet">JavaScript</div>
+      <div class="planet">MySQL</div>
+    <div class="planet">Node.JS</div>
+      
+    </div>
+
+    <!-- OUTER ORBIT -->
+    <div class="orbit orbit3">
+      <div class="planet">Git</div>
+      <div class="planet">VS Code</div>
+      <div class="planet">Excel</div>
+      <div class="planet">Agile</div>
+      <div class="planet">Communication</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 📂 PROJECTS -->
+<section id="projects">
+  <h2>Projects 💼</h2>
+
+  <div class="folder"><li><a href="https://drive.google.com/drive/folders/1Hx5fT5qXsoVaB1XQQYgPRNG5xESxG7fg" target="_blank">📁 Whatslyzer</a></li>
+  </div>
+  <div class="folder">
+    <li><a href="https://github.com/YASHIKAcoder25" target="_blank">📁 Leo AI Assistant </a></li>
+  </div>
+  <div class="folder">
+    <li><a href="https://github.com/YASHIKAcoder25" target="_blank">📁 Yummy Meals</a></li>
+  </div>
+  <div class="folder">
+    <li><a href="https://github.com/YASHIKAcoder25" target="_blank">📁 Retail Ryder</a></li>
+  </div>
+  <div class="folder">
+    <li><a href="https://github.com/YASHIKAcoder25" target="_blank">📁 Pixel Jumper</a></li>
+  </div>
+   <div class="folder">
+    <li><a href="https://github.com/YASHIKAcoder25" target="_blank">📁 GirlVerse</a></li>
+  </div>
+   <div class="folder">
+    <li><a href="https://github.com/YASHIKAcoder25" target="_blank">📁 My Study Notes</a></li>
+  </div>
+   <div class="folder">
+    <li><a href="https://github.com/YASHIKAcoder25" target="_blank">📁 Study Verse</a></li>
+  </div>
+   <div class="folder">
+    <li><a href="https://github.com/YASHIKAcoder25" target="_blank">📁 Dev Notebook</a></li>
+  </div>
+</section>
+
+<section id="Achievments">
+    <h2>Achievements 🏆</h2>
+
+    <div class="achievements-container">
+
+        <div class="achievement-card">
+            <a href="https://drive.google.com/file/d/1_NWXmDKLFUvI3IbBuZiRj7ZxSfGkkrf7/view" target="_blank">
+                Project Management Course (Udemy)
+            </a>
+        </div>
+
+        <div class="achievement-card">
+            <a href="https://developers.google.com/program" target="_blank">
+                Member of Google Developer Group (GDG)
+            </a>
+        </div>
+
+        <div class="achievement-card">
+            Gold ranker in startup project presentation (2024)
+        </div>
+
+        <div class="achievement-card">
+            Student Council Vice President (event management)
+        </div>
+
+        <div class="achievement-card">
+            Gold ranker in debate & declamation competitions
+        </div>
+
+        <div class="achievement-card">
+            HackerRank Silver (SQL)
+        </div>
+
+        <div class="achievement-card">
+            Techspire’26 Hackathon Organizer
+        </div>
+
+    </div>
+</section>
+<script src="script.js"></script>
+
+<!-- 💌 HIRE ME BUTTON -->
+<button class="hire-btn" onclick="openContact()">
+  💌 Hire Me
+</button>
+<!-- 💬 CONTACT POPUP -->
+<div id="contactPopup" class="popup">
+
+  <div class="popup-box">
+    <span class="close" onclick="closeContact()">✖</span>
+
+    <h2>Let's Connect 💖</h2>
+
+    <p>
+      📧 <a href="mailto:gopal.yashikasingh@gmail.com">
+      gopal.yashikasingh@gmail.com</a>
+    </p>
+
+    <p>
+      💻 <a href="https://github.com/YASHIKAcoder25" target="_blank">
+      GitHub</a>
+    </p>
+
+    <p>
+      🧠 <a href="https://leetcode.com/u/14052006/" target="_blank">
+      LeetCode</a>
+    </p>
+
+    <p>
+      📞 <a href="tel:+91 8949400929">
+      +91 8949400929</a>
+    </p>
+
+    <p>
+        📍<a href="https://www.google.com/maps/place/Suncity,+Sector+54,+Gurugram,+Haryana/@28.4364304,77.0915333,14z/data=!3m1!4b1!4m6!3m5!1s0x390d1f513524286d:0x9679f7d33a789835!8m2!3d28.4369353!4d77.1125599!16s%2Fg%2F1th225qs?entry=ttu&g_ep=EgoyMDI2MDQxNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Suncity, sector-54,Gurugram, India</a>
+    </p>
+
+  </div>
+
+</div>
+
+<!-- 💬 CHAT BUTTON -->
+<div class="chat-btn" onclick="toggleChat()">💬</div>
+
+<!-- 💬 CHATBOX -->
+<div class="chatbox" id="chatbox">
+
+  <div class="chat-header">
+    Yashika Bot 💖
+    <span onclick="toggleChat()">✖</span>
+  </div>
+
+  <div class="chat-body" id="chatBody">
+    <p class="bot">Hi! Ask me about Yashika 🌸</p>
+  </div>
+
+  <div class="chat-input">
+    <input type="text" id="userMsg" placeholder="Ask something...">
+    <button onclick="sendMsg()">➤</button>
+  </div>
+
+</div>
+</body>
+</html>
